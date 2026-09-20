@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Analytics } from "@vercel/analytics/react"
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import Alert from "@mui/material/Alert";
@@ -787,8 +786,29 @@ export default function App() {
               </Box>
             </ScrollReveal>
           )}
+
+          <Box
+            component="footer"
+            sx={{
+              mt: 6,
+              pt: 2.5,
+              pb: 1,
+              borderTop: "1px solid",
+              borderColor: "divider",
+              textAlign: "center",
+            }}
+          >
+            <Typography variant="body2" sx={{ color: "text.secondary" }}>
+              {t.copyright}{" "}
+              <Box
+                component="span"
+                sx={{ color: "text.primary", fontWeight: 700 }}
+              >
+                Eng.Hasan-Alalash
+              </Box>
+            </Typography>
+          </Box>
         </Box>
-       
       </Box>
     </ThemeProvider>
   );

@@ -54,6 +54,7 @@ const translations = {
     invalidWeatherData: "وصلت بيانات طقس غير مكتملة. حاول التحديث.",
     locationRateLimit: "تعذر تحديد المدينة مؤقتًا بسبب ضغط الخدمة.",
     welcomeHint: "استخدم البحث أو موقعك الحالي لبدء متابعة الطقس.",
+    copyright: "تمت برمجة التطبيق بواسطة",
 
     celsius: "°C",
     fahrenheit: "°F",
@@ -132,6 +133,7 @@ const translations = {
     invalidWeatherData: "The weather data is incomplete. Try refreshing.",
     locationRateLimit: "The city lookup service is temporarily busy.",
     welcomeHint: "Search for a city or use your location to start.",
+    copyright: "Application programmed by",
 
     celsius: "°C",
     fahrenheit: "°F",
