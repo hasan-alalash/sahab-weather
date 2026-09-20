@@ -788,10 +788,7 @@ export default function App() {
             </ScrollReveal>
           )}
         </Box>
-        <p>Hasan Alalash</p>
-         <p>Hasan Alalash</p>
-
-          <p>Hasan Alalash</p>
+       
       </Box>
     </ThemeProvider>
   );
